@@ -20,7 +20,10 @@ export default function App() {
   return (
     <div className="container">
       <header className="header">
-        <h1>Feedback</h1>
+        <div>
+          <h1>Feedback Hub</h1>
+          <p className="muted subtitle">Tell us what you think. Deployed automatically by Jenkins.</p>
+        </div>
         {session && (
           <div className="user">
             <span>Hi, {session.user.name}</span>
