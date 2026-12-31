@@ -1,0 +1,5 @@
+# Keep LF line endings for shell scripts so they run on Linux even when committed from Windows.
+* text=auto
+*.sh text eol=lf
+Jenkinsfile text eol=lf
+*.conf text eol=lf
